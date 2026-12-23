@@ -1,0 +1,77 @@
+1. Fundamentals of Queue
+
+# Basic operations
+Operation -  Purpose
+Enqueue	 -   Insert an element at the rear
+Dequeue  -	 Remove an element from the front
+Peek	 -   Access the front element
+isEmpty	 -   Check whether the queue is empty
+isFull	 -   Check whether a bounded queue is full
+Size     -   Count the elements
+
+A. Queue in C
+1. Implementation methods
+- Array-based queue
+- Linked-list-based queue
+
+2. Array-based queue:-
+
+#define MAX 5
+int queue[MAX];
+int front = -1;
+int rear = -1;
+
+- Stores elements of the same data type.
+- Uses contiguous memory.
+- Has a fixed capacity in this example.
+- Uses integer indexes to track front and rear.
+
+Empty condition: front == -1
+Full condition for a basic linear array queue: rear == MAX - 1
+
+Enqueue:-
+if (rear == MAX - 1)
+    printf("Overflow");
+else {
+    if (front == -1)
+        front = 0;
+
+    queue[++rear] = 10;
+}
+
+Dequeue:-
+if (front == -1)
+    printf("Underflow");
+else {
+    printf("%d", queue[front++]);
+
+    if (front > rear)
+        front = rear = -1;
+}
+
+3. Linked-list-based queue:-Uses dynamically allocated nodes and pointers.
+struct Node {
+    int data;
+    struct Node *next;
+};
+- Dynamic size.
+- Uses malloc() for allocation.
+- Uses free() for deallocation.
+- Front and rear are node pointers.
+- Enqueue and dequeue take O(1) with both pointers.
+
+B. Queue in Python:-
+1. Implementation methods
+2. Queue using a list
+
+queue = []
+
+# Enqueue
+queue.append(10)
+queue.append(20)
+queue.append(30)
+
+# Dequeue
+queue.pop(0)
+
+print(queue)

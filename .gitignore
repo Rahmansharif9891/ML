@@ -1,0 +1,29 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Development files
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Personal practice
+Rough/
+
+# System files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
