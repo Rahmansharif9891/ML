@@ -46,4 +46,4 @@ print(squares)
 
 
 t = (10, 20, 30)
-t[0] = 100
+t[0] = 100     # show error bcz tup is immutable

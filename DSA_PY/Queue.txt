@@ -74,4 +74,56 @@ queue.append(30)
 # Dequeue
 queue.pop(0)
 
-print(queue)
+print(queue)  # [20, 30]
+
+3. Queue using deque:-
+from collections import deque
+
+queue = deque()
+
+queue.append(10)
+queue.append(20)
+queue.append(30)
+
+queue.popleft()
+
+print(queue)   # deque([20, 30])
+
+Important Python operations:-
+
+Operation         	Python syntax	      Complexity
+
+Enqueue	            queue.append(x)      	O(1)
+Dequeue	            queue.popleft()     	O(1)
+Front               	queue[0]	        O(1)
+Rear	               queue[-1]	        O(1)
+Size	            len(queue)	            O(1)
+Empty check	         not queue	            O(1)
+
+These operations assume a collections.deque and that the queue is nonempty when accessing or removing an element.
+
+# 4. Types of Queue in C and Python:-
+- Linear Queue
+- Circular Queue
+- Priority Queue
+- Double-Ended Queue (Deque)
+
+Important concepts:-
+- Overflow: Attempting to insert into a full bounded queue.
+- Underflow: Attempting to remove from an empty queue.
+- FIFO: First inserted element is removed first.
+- Homogeneous: Elements belong to the same data type.
+- Heterogeneous: Elements can belong to different data types.
+
+(7). Real-world applications
+- CPU scheduling
+- Printer job scheduling
+- Ticket booking
+- Breadth-First Search (BFS)
+- Message queues
+- Network packet buffering
+- Customer service systems
+
+Key takeaway: The queue concept remains the same in both languages. 
+              C requires manual implementation, whereas Python
+             provides ready-to-use queue structures such as deque.
